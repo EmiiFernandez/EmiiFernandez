@@ -1,47 +1,38 @@
 # Emilia Fernández
 
-**Gestión de Datos Operativos & Calidad | Analista de Datos Jr / BI**
+**Analista de Datos | Calidad de datos y automatización de procesos**
+Estudiante de la Licenciatura en Ciencia de Datos (Universidad CAECE)
 
-Hace más de 10 años trabajo en el sector salud gestionando datos operativos y clínicos: trazabilidad regulatoria de insumos médicos ante ANMAT, control de stock consignado, conciliación con facturación y seguimiento de indicadores quirúrgicos. Actualmente curso la **Licenciatura en Ciencia de Datos** en la Universidad CAECE y el programa **EnergIA Digital (Fundación YPF)**.
+Soy óptica técnica y trabajé más de diez años en un instituto de oftalmología. Con el tiempo quedé a cargo de buena parte de los datos del circuito quirúrgico: la trazabilidad de las lentes intraoculares ante ANMAT, el stock consignado de cada laboratorio y su seguimiento con la facturación. Hoy estoy cambiando de rumbo hacia los datos.
 
-Busco integrarme a un equipo de **Análisis de Datos, Business Intelligence o Calidad de Datos**, aportando mi experiencia real en validación y consistencia de información junto con herramientas técnicas aplicadas en proyectos prácticos.
+Busco mi primer puesto en un equipo de datos, en análisis, calidad de datos o BI, donde pueda aprender de gente con más experiencia y crecer en el área.
 
-📍 **Plottier / Neuquén Capital / Cipolletti** (Disponible para modalidad presencial, híbrida o remota) · [LinkedIn](https://www.linkedin.com/in/emiliafernandez) · [e.fernandezmurgia@gmail.com](mailto:e.fernandezmurgia@gmail.com)
+📍 Plottier / Neuquén Capital / Cipolletti · Presencial, híbrido o remoto · [LinkedIn](https://www.linkedin.com/in/emiliafernandez/) · e.fernandezmurgia@gmail.com
 
----
+## Proyecto destacado: Raven
 
-## Qué aporto en un equipo de datos
+App de escritorio para seguir cada lente intraocular desde el pedido hasta el implante o la devolución. La diseñé a partir de mi trabajo diario y la construí con Claude como asistente de programación. Reemplazó las planillas de Excel por laboratorio: maneja el stock en consignación, las devoluciones, los pedidos de factura y nota de crédito, y avisa lo pendiente. Electron · React · TypeScript · SQLite.
 
-- **Control de calidad y consistencia:** Reviso la integridad de los datos antes de analizarlos, cruzando fuentes para asegurar que cada indicador refleje la realidad operativa.
-- **Análisis exploratorio y consultas:** Limpio, transformo y exploro bases de datos con **SQL** y **Python (pandas)** o **R** para responder preguntas de negocio.
-- **Visualización clara:** Construyo tableros interactivos en **Looker Studio**, **Power BI** y **Excel** enfocados en el seguimiento de métricas operativas y comerciales.
+El código es privado. Hay instaladores en [raven-versiones](https://github.com/EmiiFernandez/raven-versiones) y tengo una demo propia con 7 días de prueba, disponible a pedido.
 
----
-
-## Proyectos prácticos
+## Proyectos de datos
 
 | Proyecto | Qué hice | Herramientas |
-| :--- | :--- | :--- |
-| **[BI y Auditoría para E-commerce](https://github.com/EmiiFernandez/proyecto-bi-ecommerce-looker-studio)** | Armé un dashboard comercial en Looker Studio y audité los datos de origen con Python: detecté y corregí cuatro indicadores que estaban mal calculados. | Looker Studio, Google Sheets, Python (pandas) |
-| **[Análisis de Ventas de Retail](https://github.com/EmiiFernandez/analisis-ventas-superstore)** | Limpieza, análisis exploratorio (EDA) y consultas SQL sobre 9.800 ventas. Identifiqué que el 20 % de los productos genera el 77 % de la facturación y que el último trimestre concentra el 38,5 %. | Python, pandas, SQL, Looker Studio |
-| **[Análisis de Costos Médicos (UCAECE)](https://github.com/EmiiFernandez/medical-cost-eda)** | Trabajo académico de exploración y regresión lineal sobre 1.338 asegurados (foco en 364 casos regionales, R² = 0,88), evaluando el impacto del tabaquismo y el IMC en los costos de salud. | R, ggplot2, R Markdown |
-| **[Scoring de Riesgo Crediticio (YPF)](https://github.com/EmiiFernandez/data_science_ypf_proyecto)** | Proyecto práctico en equipo sobre 150.000 registros de clientes: limpieza, segmentación exploratoria con KMeans y prueba de modelos de clasificación. | Python, pandas, scikit-learn |
-| **[Nativo — App de Microcréditos](https://github.com/EmiiFernandez/i003-nativo-bank)** | Proyecto grupal de simulación laboral (2 meses): colaboración en base de datos relacional, estructura de endpoints y pruebas con Postman. | PostgreSQL, Java, Spring Boot, Postman |
+|---|---|---|
+| [Scoring de riesgo crediticio](https://github.com/EmiiFernandez/data_science_ypf_proyecto) | Proyecto final en equipo (EnergIA Digital, Fundación YPF). Random Forest sobre 150.000 clientes (ROC-AUC 0,866 en test) y segmentación con KMeans. | Python, pandas, scikit-learn |
+| [BI para un e-commerce](https://github.com/EmiiFernandez/proyecto-bi-ecommerce-looker-studio) | Dashboard en Looker Studio y auditoría de los datos con Python: detecté y corregí cuatro indicadores mal calculados. | Looker Studio, Google Sheets, pandas |
+| [Ventas de un retail](https://github.com/EmiiFernandez/analisis-ventas-superstore) | Limpieza, EDA y SQL sobre 9.800 ventas. El 20 % de los productos genera el 77 % de las ventas. | Python, pandas, SQL, Looker Studio |
+| [Costos médicos](https://github.com/EmiiFernandez/medical-cost-eda) | EDA y regresión lineal en R sobre 364 asegurados: el IMC solo explica el 2 %; con tabaquismo y edad, R² = 0,88. | R, ggplot2, R Markdown |
 
----
+## Con lo que trabajé
 
-## Herramientas
+Python (pandas, NumPy, scikit-learn) · SQL · R · Looker Studio · Power BI · Excel · Git y GitHub
 
-- **Trabajo diario y gestión operativa:** Excel (fórmulas, tablas dinámicas, conciliaciones), Google Sheets, trazabilidad regulatoria (ANMAT), sistemas de gestión clínica (Treelan).
-- **Análisis y visualización (formación y proyectos):** SQL (PostgreSQL, MySQL, SQLite) · Python (pandas, NumPy, Matplotlib) · R (tidyverse, ggplot2) · Looker Studio · Power BI.
-- **Complementos técnicos:** Git · GitHub · Postman · Jira · nociones de APIs REST y bases relacionales.
+## También tengo conocimientos de backend
 
----
+- [Nativo](https://github.com/EmiiFernandez/i003-nativo-bank): backend en equipo de una app de microcréditos (simulación laboral de 2 meses, Igrowker). Java, Spring Boot, PostgreSQL, JWT.
+- [OptiData-API](https://github.com/EmiiFernandez/OptiData-API): API REST para pacientes y prescripciones de una óptica. Java, Spring Boot, MySQL, Flyway.
 
 ## Formación
 
-- **Licenciatura en Ciencia de Datos** — Universidad CAECE *(2025 – en curso)*
-- **Data Science (EnergIA Digital)** — Fundación YPF *(2026 – en curso)*
-- **Data Analytics con Python & BI Consulting** — Talento Tech *(2025)*
-- **Professional Developer & Backend Specialist** — Digital House *(2022 – 2024)*
-- **Óptica Técnica Universitaria y Posgrado** — Universidad de Buenos Aires (UBA) *(2009 – 2013)*
+Licenciatura en Ciencia de Datos, Universidad CAECE (en curso) · Data Science + IA, EnergIA Digital y Fundación YPF (2026) · Data Analytics con Python y BI, Talento Tech (2025) · Professional Developer y Back End Specialist, Digital House (2022–2024) · Óptica Técnica Universitaria, UBA (2009–2012)
