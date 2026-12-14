@@ -1,6 +1,7 @@
 # Emilia Fernández
 
 **Analista de Datos | Calidad de datos y automatización de procesos**
+
 Estudiante de la Licenciatura en Ciencia de Datos (Universidad CAECE)
 
 Soy óptica técnica y trabajé más de diez años en un instituto de oftalmología. Con el tiempo quedé a cargo de buena parte de los datos del circuito quirúrgico: la trazabilidad de las lentes intraoculares ante ANMAT, el stock consignado de cada laboratorio y su seguimiento con la facturación. Hoy estoy cambiando de rumbo hacia los datos.
@@ -20,7 +21,7 @@ El código es privado. Hay instaladores en [raven-versiones](https://github.com/
 | Proyecto | Qué hice | Herramientas |
 |---|---|---|
 | [Scoring de riesgo crediticio](https://github.com/EmiiFernandez/data_science_ypf_proyecto) | Proyecto final en equipo (EnergIA Digital, Fundación YPF). Random Forest sobre 150.000 clientes (ROC-AUC 0,866 en test) y segmentación con KMeans. | Python, pandas, scikit-learn |
-| [BI para un e-commerce](https://github.com/EmiiFernandez/proyecto-bi-ecommerce-looker-studio) | Dashboard en Looker Studio y auditoría de los datos con Python: detecté y corregí cuatro indicadores mal calculados. | Looker Studio, Google Sheets, pandas |
+| [BI para un e-commerce](https://github.com/EmiiFernandez/proyecto-bi-ecommerce-looker-studio) | Dashboard en Looker Studio. Calidad de datos, preparación en Google Sheets | Looker Studio, Google Sheets, pandas |
 | [Ventas de un retail](https://github.com/EmiiFernandez/analisis-ventas-superstore) | Limpieza, EDA y SQL sobre 9.800 ventas. El 20 % de los productos genera el 77 % de las ventas. | Python, pandas, SQL, Looker Studio |
 | [Costos médicos](https://github.com/EmiiFernandez/medical-cost-eda) | EDA y regresión lineal en R sobre 364 asegurados: el IMC solo explica el 2 %; con tabaquismo y edad, R² = 0,88. | R, ggplot2, R Markdown |
 
